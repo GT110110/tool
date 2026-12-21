@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero Translate"
+  short_description: "翻译本地或 Zotero 论文 PDF，核对漏译、版式和图表公式"
+  default_prompt: "用 $zotero-translate 将选定的论文全文译成一份无水印中文 PDF，保留英文参考文献和图表公式，交付本地文件并说明漏译和排版检查结果。"
