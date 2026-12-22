@@ -1,0 +1,5 @@
+name: character_identity_lock
+title: 人物确定与角色身份锁定
+description: Lock a recurring character identity from one anchor image by producing a three view sheet, seven angle turn sheet, expression sheet, face macro sheet, measured face proportion annotation, and a proportion data table for Feishu import. Use when the user asks to determine, lock, or document a character identity before generating more images or videos.
+category: Media
+include_in_prompt: true
